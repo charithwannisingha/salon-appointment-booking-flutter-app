@@ -1,0 +1,48 @@
+name: salon_ru_app
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.9.0
+  cloud_firestore: ^6.4.1
+  firebase_auth: ^6.5.1
+  intl: ^0.20.2
+  fl_chart: ^1.2.0
+  
+  # 🌟 අලුතින් එකතු කළ Premium UI සහ Image Upload පැකේජ්
+  google_fonts: ^6.2.1
+  image_picker: ^1.1.2
+  firebase_storage: 13.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1 # 🌟 App Icon වෙනස් කිරීමට අවශ්‍ය Package එක
+
+flutter:
+  uses-material-design: true
+  
+  # 🌟 ඔයාගේ ලෝගෝ එක App එකට හඳුන්වා දීම
+  assets:
+    - assets/logo.png
+
+# 🌟 App Icon එක Android, iOS සහ Web වලට සැකසීමේ කේත කොටස
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  web:
+    generate: true
+    image_path: "assets/logo.png"
+    background_color: "#FFFFFF"
+    theme_color: "#000000"
